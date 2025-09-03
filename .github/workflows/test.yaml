@@ -1,0 +1,14 @@
+name: Hello World Workflow
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch: # allows manual trigger
+
+jobs:
+  hello:
+    runs-on: ubicloud-standard-2
+    steps:
+      - name: Print Hello World
+        run: echo "Hello World"
+
